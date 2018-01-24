@@ -36,3 +36,40 @@ bool Song::saveProjectFile( const QString & filename )
 }
 ```
 
+## m_oldTicksPerTact
+
+This variable field seems to tracks MIDI tempo change. This is not quite sure for me.
+
+```C++
+Song::Song() :
+	TrackContainer(),
+	m_globalAutomationTrack( dynamic_cast<AutomationTrack *>(
+				Track::create( Track::HiddenAutomationTrack,
+								this ) ) ),
+	m_tempoModel( DefaultTempo, MinTempo, MaxTempo, this, tr( "Tempo" ) ),
+	m_timeSigModel( this ),
+	m_oldTicksPerTact( DefaultTicksPerTact ),
+	m_masterVolumeModel( 100, 0, 200, this, tr( "Master volume" ) ),
+	m_masterPitchModel( 0, -12, 12, this, tr( "Master pitch" ) ),
+	m_fileName(),
+	m_oldFileName(),
+	m_modified( false ),
+	m_loadOnLaunch( true ),
+	m_recording( false ),
+	m_exporting( false ),
+	m_exportLoop( false ),
+	m_renderBetweenMarkers( false ),
+	m_playing( false ),
+	m_paused( false ),
+	m_loadingProject( false ),
+	m_isCancelled( false ),
+	m_playMode( Mode_None ),
+	m_length( 0 ),
+	m_patternToPlay( NULL ),
+	m_loopPattern( false ),
+	m_elapsedMilliSeconds( 0 ),
+	m_elapsedTicks( 0 ),
+	m_elapsedTacts( 0 )
+{
+...
+```
