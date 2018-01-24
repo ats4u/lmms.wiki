@@ -35,11 +35,11 @@ I had to change **DefaultTicksPerTact** to a much larger value like 1920 to impl
 
 By the way 1920 does not contain seven or eleven as its factor but it is not audible anymore.
 
-## The Side Effect of changing **DefaultTicksPerTakt** 
+## The Side Effect of changing **DefaultTicksPerTact** 
 
-Changing the constant **DefaultTicksPerTakt** drastically affects to LMMS's entire system. But I found it was not very bad thanks for the extremely tidy LMMS's source codes.
+Changing the constant **DefaultTicksPerTact** drastically affects to LMMS's entire system. But I found it was not very bad thanks for the highly tidy LMMS's source codes.
 
-Only side effect which I saw is : upper compatibility. Changing **DefaultTicksPerTakt** makes LMMS play older projects faster than expected.
+Only side effect which I saw is : backward compatibility. Changing **DefaultTicksPerTact** makes LMMS play older projects faster than expected.
 
 ## The Countermeasure for the problem
 
