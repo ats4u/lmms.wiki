@@ -10,7 +10,7 @@ As I am a contemporary jazz musician, I heavily use various tuplets such as quin
 * [Vijay Iyer Trio 'Human Nature' | Live Studio Session](https://www.youtube.com/watch?v=NEVJRdo-eHc)
 * [Kenny Werner - Dolphin Dance - feat. Johannes Weidenmueller, Ari Hoenig](https://www.youtube.com/watch?v=80EQod7qEmY)
 
-They often switch between various "times" in a song; they often play two or more times at same time,too. There may be no common name for this style but let me call it here as **multiple time switching**. **multiple time switching** is a nondenominational tern of mine but this technique is very popular in various music these days.
+They often switch between various "times" in a song; they often play two or more times at same time,too. There may be no common name for this style but let me call it here as **multiple time switching**.  Multiple time switching is a nondenominational tern of mine but this technique is very popular in various music these days.
 
 Any DAW application which has any quantization functionality other than three or four per a beat could implement multiple time switching. But currently there is no such DAW solution which enables you to input tuplets other than three and four.
 
