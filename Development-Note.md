@@ -1,4 +1,6 @@
-## Adding a field which contains current TicksPerTakt
+## Adding a field variable which contains current TicksPerTact to Song class
+
+Let's call the new field variable  **m_currentTicksPerTact**
 
 You should see around here :
 
@@ -36,9 +38,7 @@ bool Song::saveProjectFile( const QString & filename )
 }
 ```
 
-## m_oldTicksPerTact
-
-This variable field seems to tracks MIDI tempo change. This is not quite sure for me.
+## Adding field
 
 ```C++
 Song::Song() :
@@ -72,4 +72,41 @@ Song::Song() :
 	m_elapsedTacts( 0 )
 {
 ...
+```
+** m_currentTicksPerTact ** may be similar to **m_tempoModel**
+
+
+
+### m_oldTicksPerTact
+This variable field seems to tracks MIDI tempo change. This is not quite sure for me.
+
+###  ticksPerTact()
+The method ticksPerTact() is merely delegating to MidiTime functions; this seems to be processing MIDI tempo change.
+
+Song.h
+```C++
+	inline int getTacts() const
+	{
+		return currentTact();
+	}
+
+	inline int ticksPerTact() const
+	{
+		return MidiTime::ticksPerTact(m_timeSigModel);
+	}
+
+	// Returns the beat position inside the bar, 0-based
+	inline int getBeat() const
+	{
+		return getPlayPos().getBeatWithinBar(m_timeSigModel);
+	}
+	// the remainder after bar and beat are removed
+	inline int getBeatTicks() const
+	{
+		return getPlayPos().getTickWithinBeat(m_timeSigModel);
+	}
+	inline int getTicks() const
+	{
+		return currentTick();
+	}
 ```
