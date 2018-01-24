@@ -31,7 +31,9 @@ const int DefaultStepsPerTact = 16;
 const int DefaultBeatsPerTact = DefaultTicksPerTact / DefaultStepsPerTact;
 ```
 
-I had to change **DefaultTicksPerTact** to a much larger value like 1920 to implement the quantization. By the way 1920 does not contain seven or eleven as its factor. But it is not audible anymore.
+I had to change **DefaultTicksPerTact** to a much larger value like 1920 to implement the quantization; otherwise we would get a rounding error so that the length of a measure shorts for 1/192 measure = 1/48 beat.
+
+By the way 1920 does not contain seven or eleven as its factor but it is not audible anymore.
 
 ## The Side Effect of changing **DefaultTicksPerTakt** 
 
