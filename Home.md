@@ -10,7 +10,7 @@ As I am a contemporary jazz musician, I heavily use various tuplets such as quin
 * [Vijay Iyer Trio 'Human Nature' | Live Studio Session](https://www.youtube.com/watch?v=NEVJRdo-eHc)
 * [Kenny Werner - Dolphin Dance - feat. Johannes Weidenmueller, Ari Hoenig](https://www.youtube.com/watch?v=80EQod7qEmY)
 
-They often switch between various "times" in a song; they often play two or more times at same time,too. There may be no common name for this style but let me call it here as **multiple time switching**.
+They often switch between various "times" in a song; they often play two or more times at same time,too. There may be no common name for this style but let me call it here as **multiple time switching**. **multiple time switching** is a nondenominational tern of mine but this technique is very popular in various music these days.
 
 Any DAW application which has any quantization functionality other than three or four per a beat could implement multiple time switching. But currently there is no such DAW solution which enables you to input tuplets other than three and four.
 
@@ -54,7 +54,4 @@ I have done a cursory research for this and found following pages:
 I found some people do want the quantization. I also found some people want it for Song Editor,too.
 
 For my current assumption is : changing **DefaultTicksPerTakt** from constant value to a variable. Now **DefaultTicksPerTakt** is merely hard coded to 192. If change this to a variable and set its default value to 192, the  affect to LMMS's entire system will be minimized.
-
-
-
 
