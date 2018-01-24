@@ -16,7 +16,8 @@ Any DAW application which has any quantization functionality other than three or
 
 I have experimented to implement the quantization in LMMS and I found it was not very difficult.
 
-![[YouTube](https://youtu.be/z0xKevUfZg8)](https://img.youtube.com/vi/z0xKevUfZg8/maxresdefault.jpg)
+[![](https://img.youtube.com/vi/z0xKevUfZg8/maxresdefault.jpg)](https://youtu.be/z0xKevUfZg8)
+
 
 ## The Problem is Lack of its MIDI Resolution
 
