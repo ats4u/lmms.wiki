@@ -2,7 +2,7 @@
 
 You should see around here :
 
-[core/Song.cpp#L1202]( https://github.com/LMMS/lmms/blob/32f07ac317b42dda42a1d00b0a3b1fa1feef0655/src/core/Song.cpp )
+[core/Song.cpp]( https://github.com/LMMS/lmms/blob/32f07ac317b42dda42a1d00b0a3b1fa1feef0655/src/core/Song.cpp#L1202 )
 
 ```C++
 // only save current song as _filename and do nothing else
