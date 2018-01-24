@@ -73,7 +73,9 @@ Song::Song() :
 {
 ...
 ```
-** m_currentTicksPerTact ** may be similar to **m_tempoModel**
+**m_currentTicksPerTact** may be similar to **m_tempoModel**
+
+
 
 
 
