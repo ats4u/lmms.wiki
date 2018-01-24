@@ -14,9 +14,13 @@ They often switch between various "times" in a song; they often play two or more
 
 Any DAW application which has any quantization functionality other than three or four per a beat could implement multiple time switching. But currently there is no such DAW solution which enables you to input tuplets other than three and four.
 
-I have experimented to implement the quantization in LMMS and I found it was not very difficult. The problem is that LMMS's MIDI resolution is 192 which is too low to implement the quantization.
+I have experimented to implement the quantization in LMMS and I found it was not very difficult.
 
-192 is 2 ^ 6 * 3 . It only contains two and three as its factors; therefore it cannot play tuplets other than two and three.
+![[YouTube](https://youtu.be/z0xKevUfZg8)](https://img.youtube.com/vi/z0xKevUfZg8/maxresdefault.jpg)
+
+## The Problem is Lack of its MIDI Resolution
+
+The problem is that LMMS's MIDI resolution is 192 which is too low to implement the quantization. 192 is 2 ^ 6 * 3 . It only contains two and three as its factors; therefore it cannot play tuplets other than two and three.
 
 [MidiTime.h](https://github.com/LMMS/lmms/blob/32f07ac317b42dda42a1d00b0a3b1fa1feef0655/include/MidiTime.h)
 ```C++
@@ -26,7 +30,15 @@ const int DefaultStepsPerTact = 16;
 const int DefaultBeatsPerTact = DefaultTicksPerTact / DefaultStepsPerTact;
 ```
 
+I had to change **DefaultTicksPerTact** to a much larger value like 1920 to implement the quantization. By the way 1920 does not contain seven or eleven as its factor. But it is not audible anymore.
 
+## The Side Effect of changing **DefaultTicksPerTakt** 
+
+Changing the constant **DefaultTicksPerTakt** drastically affects to LMMS's entire system. But I found it was not very bad thanks for the extremely tidy LMMS's source codes.
+
+Only side effect which I saw is : upper compatibility. Changing **DefaultTicksPerTakt** makes LMMS play older projects faster than expected.
+
+## The Countermeasure for the problem
 
 I have done a cursory research for this and found following pages: 
 * [How to make reggae](http://lmms.io/forum/viewtopic.php?f=3&t=3450#p11030)
@@ -35,4 +47,11 @@ I have done a cursory research for this and found following pages:
 * [Finer Scaling In The Sequencer #874 ](https://github.com/LMMS/lmms/issues/874)
 * [Adjustable grids in the song editor #3395 ](https://github.com/LMMS/lmms/issues/3395)
 * [Making Reggae Tutorial 1: “The Basics”](https://archiewahwah.wordpress.com/2013/12/09/making-reggae-tutorial-1-the-basics/)
+
+I found some people do want the quantization. I also found some people want it for Song Editor,too.
+
+For my current assumption is : changing **DefaultTicksPerTakt** from constant value to a variable. Now **DefaultTicksPerTakt** is merely hard coded to 192. If change this to a variable and set its default value to 192, the  affect to LMMS's entire system will be minimized.
+
+
+
 
