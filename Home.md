@@ -35,15 +35,15 @@ I had to change **DefaultTicksPerTact** to a much larger value like 1920 to impl
 
 By the way 1920 does not contain seven or eleven as its factor but it is not audible anymore.
 
-## The Side Effect of changing **DefaultTicksPerTact** 
+## The Side Effect of increasing **DefaultTicksPerTact** 
 
 Changing the constant **DefaultTicksPerTact** drastically affects to LMMS's entire system. But I found it was not very bad thanks for the highly tidy LMMS's source codes.
 
-Only side effect which I saw is : backward compatibility. Changing **DefaultTicksPerTact** makes LMMS play older projects faster than expected.
+Only side effect which I saw is backward compatibility; changing **DefaultTicksPerTact** makes LMMS play older projects faster than expected.
 
-## The Countermeasure for the problem
+## Previous Discussions Related to Increasing LMMS's PPQN
 
-I have done a cursory research for this and found following pages: 
+I have done a cursory research for this and found following pages:
 * [How to make reggae](http://lmms.io/forum/viewtopic.php?f=3&t=3450#p11030)
 * [More PPQN? #1530](https://github.com/LMMS/lmms/issues/1530)
 * [Disabling or changing the Song Editor's Bar Grid #2171 ](https://github.com/LMMS/lmms/issues/2171)
@@ -53,5 +53,21 @@ I have done a cursory research for this and found following pages:
 
 I found some people do want the quantization. I also found some people want it for Song Editor,too.
 
-For my current assumption is : changing **DefaultTicksPerTakt** from constant value to a variable. Now **DefaultTicksPerTakt** is merely hard coded to 192. If change this to a variable and set its default value to 192, the  affect to LMMS's entire system will be minimized.
+## My ideas about Countermeasure for the Side Effect
+
+As a countermeasure to this side effect, two thoughts comes into my mind :
+
+* Dynamic DefaultTicksPerTact Method
+* Static DefaultTicksPerTact Method
+
+### Dynamic DefaultTicksPerTact Method
+For the current state, **DefaultTicksPerTact** is merely hard coded to 192. Changing **DefaultTicksPerTact** from constant value to a field variable on the Song object allows entire system to dynamically change PPQN.
+
+### Static DefaultTicksPerTact Method
+Let **DefaultTicksPerTact** remain a constant value and increase it to sufficient value. Whenever the system loads a project file, adjust values for position and length of every single notes. If the new value of DefaultTicksPerTact is 3840, this is 20 times larger than the original value 192. Adjusting values for position and length of the notes by multiplying them by 20 makes LMMS to play older project files correctly.
+
+### Discussion
+Both methods need to keep current PPQN value to the project file.
+
+
 
