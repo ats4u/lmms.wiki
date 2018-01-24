@@ -1,4 +1,3 @@
-# Improving LMMS's quantization
 by [Ats Oka](https://github.com/ats4u/)
 
 ## Motivation
