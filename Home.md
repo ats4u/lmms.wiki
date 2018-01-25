@@ -57,17 +57,33 @@ I found some people do want the quantization. I also found some people want it f
 
 As a countermeasure to this side effect, two thoughts comes into my mind :
 
-* Dynamic DefaultTicksPerTact Method
-* Static DefaultTicksPerTact Method
+1. Dynamic DefaultTicksPerTact Method ( DDM )
+2. Static DefaultTicksPerTact Method ( SDM )
 
-### Dynamic DefaultTicksPerTact Method
+### 1. Dynamic DefaultTicksPerTact Method (DDM)
 For the current state, **DefaultTicksPerTact** is merely hard coded to 192. Changing **DefaultTicksPerTact** from constant value to a field variable on the Song object allows entire system to dynamically change PPQN.
 
-### Static DefaultTicksPerTact Method
-Let **DefaultTicksPerTact** remain a constant value and increase it to sufficient value. Whenever the system loads a project file, adjust values for position and length of every single notes. If the new value of DefaultTicksPerTact is 3840, this is 20 times larger than the original value 192. Adjusting values for position and length of the notes by multiplying them by 20 makes LMMS to play older project files correctly.
-
-### Discussion
-Both methods need to keep current PPQN value to the project file.
+### 2. Static DefaultTicksPerTact Method (SDM)
+Let **DefaultTicksPerTact** remain a constant value and increase it to any sufficient value. Whenever the system loads a project file, adjust values for position and length of every single notes. If the new value of DefaultTicksPerTact is 3840, this is 20 times larger than the original value 192. Adjusting values for position and length of the notes by multiplying them by 20 makes LMMS to play older project files correctly.
 
 
+## Discussion
+* Both methods need to keep current PPQN value to the project file.
+* Its backward compatibility will not be broken if the song loader regards absence of PPQN in those project files as 48 (=192 TicksPerTact).
+* DDM requires that every objects which referes DefaultTicksPerTact must keep the pointer to the current Song object.
+* SDM requires a new routine to traverse every notes inside every track objects.
 
+There are 13 files which refer DefaultTicksPerTact :
+* include/MidiTime.h 
+* include/Song.h 
+* plugins/MidiImport/MidiImport.cpp 
+* src/tracks/SampleTrack.cpp 
+* src/tracks/Pattern.cpp 
+* src/gui/editors/AutomationEditor.cpp 
+* src/gui/editors/PianoRoll.cpp 
+* src/gui/TimeLineWidget.cpp 
+* src/gui/widgets/TimeDisplayWidget.cpp 
+* src/core/Engine.cpp 
+* src/core/BBTrackContainer.cpp 
+* src/core/midi/MidiTime.cpp 
+* src/core/Song.cpp 
