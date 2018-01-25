@@ -1,5 +1,37 @@
 ## Adding a field variable which contains current TicksPerTact to Song class
 
+```grep
+> grep -r DefaultTicksPerTact *
+include/MidiTime.h:const int DefaultTicksPerTact = 192;
+include/MidiTime.h:const int DefaultBeatsPerTact = DefaultTicksPerTact / DefaultStepsPerTact;
+include/Song.h:const tick_t MaxSongLength = 9999 * DefaultTicksPerTact;
+plugins/MidiImport/MidiImport.cpp:		if( !ap || time > lastPos + DefaultTicksPerTact )
+plugins/MidiImport/MidiImport.cpp:		if( !p || n.pos() > lastEnd + DefaultTicksPerTact )
+plugins/MidiImport/MidiImport.cpp:	double ticksPerBeat = DefaultTicksPerTact / beatsPerTact;
+src/tracks/SampleTrack.cpp:	int ticksPerTact = DefaultTicksPerTact * ( nom / den );
+src/tracks/SampleTrack.cpp:	float ticksPerTact = DefaultTicksPerTact * nom / den;
+src/tracks/Pattern.cpp:	return addNote( Note( MidiTime( -DefaultTicksPerTact ),
+src/gui/editors/AutomationEditor.cpp:		int ticksPerBeat = DefaultTicksPerTact /
+src/gui/editors/AutomationEditor.cpp:		quantization = DefaultTicksPerTact;
+src/gui/editors/AutomationEditor.cpp:	quantization = DefaultTicksPerTact / quantization;
+src/gui/editors/PianoRoll.cpp:	m_lenOfNewNotes( MidiTime( 0, DefaultTicksPerTact/4 ) ),
+src/gui/editors/PianoRoll.cpp:		int ticksPerBeat = DefaultTicksPerTact /
+src/gui/editors/PianoRoll.cpp:			return DefaultTicksPerTact / 16;
+src/gui/editors/PianoRoll.cpp:	return DefaultTicksPerTact / text.right( text.length() - 2 ).toInt();
+src/gui/editors/PianoRoll.cpp:	return DefaultTicksPerTact / text.right( text.length() - 2 ).toInt();
+src/gui/TimeLineWidget.cpp:	m_loopPos[1] = DefaultTicksPerTact;
+src/gui/widgets/TimeDisplayWidget.cpp:			tick = ( s->getMilliseconds() * s->getTempo() * (DefaultTicksPerTact / 4 ) ) / 60000 ;
+src/core/Engine.cpp:				DefaultTicksPerTact / s_song->getTempo();
+src/core/BBTrackContainer.cpp:		( *it )->removeTact( _bb * DefaultTicksPerTact );
+src/core/BBTrackContainer.cpp:							DefaultTicksPerTact );
+src/core/midi/MidiTime.cpp:	return DefaultTicksPerTact * sig.numerator() / sig.denominator();
+src/core/Song.cpp:tick_t MidiTime::s_ticksPerTact = DefaultTicksPerTact;
+src/core/Song.cpp:	m_oldTicksPerTact( DefaultTicksPerTact ),
+src/core/Song.cpp:		m_ticksPerTact.setValue( DefaultTicksPerTact );
+src/core/Song.cpp:			m_ticksPerTact.setValue( OldDefaultTicksPerTact );
+```
+
+
 Let's call the new field variable  **m_currentTicksPerTact**
 
 You should see around here :
