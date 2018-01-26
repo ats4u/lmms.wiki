@@ -55,7 +55,7 @@ I found some people do want the quantization. I also found some people want it f
 
 ## My ideas about Countermeasure for the Side Effect
 
-As a countermeasure to this side effect, two thoughts comes into my mind :
+As a countermeasure to this side effect, two thoughts came into my mind :
 
 1. Dynamic DefaultTicksPerTact Method ( DDM )
 2. Static DefaultTicksPerTact Method ( SDM )
