@@ -21,7 +21,7 @@ I have experimented to implement the quantization in LMMS and I found it was not
 But I have found some problems.
 
 ## Problems
-When I experimentally implement the extended quantization, I have encountered some problems. I will describe those problems below :
+When I experimentally implement the extended quantization, I have encountered some problems. I will describe those problems in the other pages.
 
 
 
