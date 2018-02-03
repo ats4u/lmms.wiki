@@ -14,6 +14,18 @@ They often switch between various "times" in a song; they often play two or more
 
 Any DAW application which has any quantization functionality other than three or four per a beat could implement multiple time switching. But currently there is no such DAW solution which enables you to input tuplets other than three and four.
 
+In this song, the bars change its length.
+
+* [Mastodon - Cut you up with a Linoleum Knife](https://www.youtube.com/watch?v=53s13hXBX8w)
+
+Listening to this at first time, you might think this is all in four time, but it is not. The last bar in the intro part of this song is actually three time. Let me call it here as **bar length modification**. 
+
+### The Current Situation
+**multiple time switching** may be performed by shrinking five quarter notes in to the size. This method is available in many DAW applications. But it is not effective. **bar length modification** is supported in many DAW applications. LMMS does not currently support bar length modification.
+
+
+## The Result of My Experiment to implement MTS and BLM 
+
 I have experimented to implement the quantization in LMMS and I found it was not very difficult.
 
 [![](https://img.youtube.com/vi/z0xKevUfZg8/maxresdefault.jpg)](https://youtu.be/z0xKevUfZg8)
