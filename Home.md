@@ -23,5 +23,5 @@ But I have found some problems.
 ## Problems
 When I experimentally implement the extended quantization, I have encountered some problems. I will describe those problems in the other pages.
 
-
+* [How to increase DefaultTicksPerTact ]( https://github.com/ats4u/lmms/wiki/1.-Increasing-DefaultTicksPerTact )
 
