@@ -10,7 +10,7 @@ As I am a contemporary jazz musician, I heavily use various tuplets such as quin
 * [Vijay Iyer Trio 'Human Nature' | Live Studio Session](https://www.youtube.com/watch?v=NEVJRdo-eHc)
 * [Kenny Werner - Dolphin Dance - feat. Johannes Weidenmueller, Ari Hoenig](https://www.youtube.com/watch?v=80EQod7qEmY)
 
-They often switch between various "times" in a song; they often play two or more times at same time. There may be no common name for this style but let me call it here as **multiple time switching**.  Multiple time switching is a nondenominational tern of mine but this technique is very popular in various music these days.
+They often switch between various "times" in a song; they often play two or more times at same time. There may be no common name for this style but let me call it here as **multiple time switching (MTS)** .  Multiple time switching is a nondenominational tern of mine but this technique is very popular in various music these days.
 
 Any DAW application which has any quantization functionality other than three or four per a beat could implement multiple time switching. But currently there is no such DAW solution which enables you to input tuplets other than three and four.
 
@@ -18,7 +18,7 @@ In this song, the bars change its length.
 
 * [Mastodon - Cut you up with a Linoleum Knife](https://www.youtube.com/watch?v=53s13hXBX8w)
 
-Listening to this at first time, you might think this is all in four time, but it is not. The last bar in the intro part of this song is actually three time. Let me call it here as **bar length modification**. 
+Listening to this at first time, you might think this is all in four time, but it is not. The last bar in the intro part of this song is actually three time. Let me call it here as **bar length modification (BLM)**. 
 
 ## The Current Situation
 In many DAW solution, **multiple time switching** may be performed by shrinking five quarter notes in to the size. This method is available without any special appliance, but it is not effective.
