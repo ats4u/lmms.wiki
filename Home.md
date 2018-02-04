@@ -20,8 +20,10 @@ In this song, the bars change its length.
 
 Listening to this at first time, you might think this is all in four time, but it is not. The last bar in the intro part of this song is actually three time. Let me call it here as **bar length modification**. 
 
-### The Current Situation
-In many DAW solution,  **multiple time switching** may be performed by shrinking five quarter notes in to the size. This method is available in many DAW applications. But it is not effective. **bar length modification** is supported in many DAW applications. LMMS does not currently support bar length modification.
+## The Current Situation
+In many DAW solution, **multiple time switching** may be performed by shrinking five quarter notes in to the size. This method is available without any special appliance, but it is not effective.
+
+**bar length modification** is supported in many DAW applications. LMMS does not currently support bar length modification.
 
 
 ## The Result of My Experiment to implement MTS and BLM 
