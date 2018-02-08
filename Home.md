@@ -3,7 +3,7 @@ by [Ats Oka](https://github.com/ats4u/)
 
 ## About Me
 
-Please, let me introduce myself a while. This is actually the first attempt to write something in English and show it to public during whole of my life. SO please excuse me if there is anything which lacks politeness or contains vulgarity. If so, it is because of lack of experience.
+Please, let me introduce myself at first... This is actually the first attempt to write something in English and show it to public during whole of my life. SO please excuse me if there is anything which lacks politeness or contains vulgarity. If so, it is because of lack of experience.
 
 And this is also the first attempt to write in C++ and show it to public, too. Because my entire career as programmer has been written by Delphi and Java... So my modification may consist bad manner of writing in C++.
 
