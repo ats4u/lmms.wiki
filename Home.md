@@ -3,9 +3,9 @@ by [Ats Oka](https://github.com/ats4u/)
 
 ## About Me
 
-Please, let me introduce myself at first... This is actually the first attempt to write something in English and show it to public during whole of my life. SO please excuse me if there is anything which lacks politeness or contains vulgarity. If so, it is because of lack of experience.
+At the beginning of all, please let me introduce myself. I am very new to open source community and this is actually my first contribution. So is writing in English,too. SO please excuse me if there is anything which lacks politeness or contains vulgarity. It is because of my lack of experience.
 
-And this is also the first attempt to write in C++ and show it to public, too. Because my entire career as programmer has been written by Delphi and Java... So my modification may consist bad manner of writing in C++.
+And this is also the first attempt to write in C++ and show it to public, too. Because my entire career as programmer has been built by writing Delphi and Java... So my modification may consist bad manner of writing in C++.
 
 Excuse me in advance.
 
@@ -13,9 +13,7 @@ I am also a jazz guitarist.
 * [1 YouTube](https://www.youtube.com/watch?v=8-z6FS6s76s)
 * [2 SoundCloud](https://soundcloud.com/ats4u/dolphin-dance-absmile-20171216-short)
 
-So computer music things are also very new to me,too.
-
-Excuse me in advance.
+Thus, computer music things are also very new to me, too.
 
 ## Motivation
 
@@ -28,7 +26,7 @@ As I am a contemporary jazz musician, I heavily use various tuplets such as quin
 * [Vijay Iyer Trio 'Human Nature' | Live Studio Session](https://www.youtube.com/watch?v=NEVJRdo-eHc)
 * [Kenny Werner - Dolphin Dance - feat. Johannes Weidenmueller, Ari Hoenig](https://www.youtube.com/watch?v=80EQod7qEmY)
 
-In the video, Vijay Iyer plays the song in 13 time. In the first part of this song, he divide 13 as 5, 5, 3 then change the way to divide as 3, 3, 3, 4; that is, the song is played 13 time. Kenny Werner plays the song in 7 time with the 5 time intro, then change the time signature to 4 time.
+In the video, Vijay Iyer plays the song in 13 time. In the first part of this song, he divide 13 as 5, 5, 3 then change the way to divide as 3, 3, 3, 4; that is, the song is played 13 time. Kenny Werner plays the intro in 5 time and latter in 7, then change to the 4 time swing.
 
 They often switch between various "times" in a song; they often play two or more times at same time.There may be no common name for this style but let me call it here as **multiple time switching (MTS)** .  Multiple time switching is a nondenominational tern of mine but this technique is very popular in various music these days.
 
