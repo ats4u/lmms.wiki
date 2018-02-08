@@ -1,7 +1,25 @@
 # Improving LMMS's quantization
 by [Ats Oka](https://github.com/ats4u/)
 
+## About Me
+
+Please, let me introduce myself a while. This is actually the first attempt to write something in English and show it to public during whole of my life. SO please excuse me if there is anything which lacks politeness or contains vulgarity. If so, it is because of lack of experience.
+
+And this is also the first attempt to write in C++ and show it to public, too. Because my entire career as programmer has been written by Delphi and Java... So my modification may consist bad manner of writing in C++.
+
+Excuse me in advance.
+
+I am also a jazz guitarist.
+* [1 YouTube](https://www.youtube.com/watch?v=8-z6FS6s76s)
+* [2 SoundCloud](https://soundcloud.com/ats4u/dolphin-dance-absmile-20171216-short)
+
+So computer music things are also very new to me,too.
+
+Excuse me in advance.
+
 ## Motivation
+
+### Multiple Time Switching
 
 The reason why I forked a new branch from LMMS is to improve its quantization functionality.
 
@@ -12,13 +30,15 @@ As I am a contemporary jazz musician, I heavily use various tuplets such as quin
 
 They often switch between various "times" in a song; they often play two or more times at same time. There may be no common name for this style but let me call it here as **multiple time switching (MTS)** .  Multiple time switching is a nondenominational tern of mine but this technique is very popular in various music these days.
 
-Any DAW application which has any quantization functionality other than three or four per a beat could implement multiple time switching. But currently there is no such DAW solution which enables you to input tuplets other than three and four.
+Basically any DAW application which has any quantization functionality which enables you to input tuplets other than three or four per a beat could implement multiple time switching; currently there are some of such DAW solutions,but they are not specialized for the purpose.
+
+### Bar Length Modification
 
 In this song, the bars change its length.
 
 * [Mastodon - Cut you up with a Linoleum Knife](https://www.youtube.com/watch?v=53s13hXBX8w)
 
-Listening to this at first time, you might think this is all in four time, but it is not. The last bar in the intro part of this song is actually three time. Let me call it here as **bar length modification (BLM)**. 
+Listening to this at first time, you might think this is all in four time, but it is not. The last bar in its intro part of this song is actually three time. Let me call it here as **bar length modification (BLM)**.  This might be commonly called as Time Signature Change.
 
 ## The Current Situation
 In many DAW solution, **multiple time switching** may be performed by shrinking five quarter notes in to the size. This method is available without any special appliance, but it is not effective.
