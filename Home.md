@@ -28,7 +28,9 @@ As I am a contemporary jazz musician, I heavily use various tuplets such as quin
 * [Vijay Iyer Trio 'Human Nature' | Live Studio Session](https://www.youtube.com/watch?v=NEVJRdo-eHc)
 * [Kenny Werner - Dolphin Dance - feat. Johannes Weidenmueller, Ari Hoenig](https://www.youtube.com/watch?v=80EQod7qEmY)
 
-They often switch between various "times" in a song; they often play two or more times at same time. There may be no common name for this style but let me call it here as **multiple time switching (MTS)** .  Multiple time switching is a nondenominational tern of mine but this technique is very popular in various music these days.
+In the video, Vijay Iyer plays the song in 13 time. In the first part of this song, he divide 13 as 5, 5, 3 then change the way to divide as 3, 3, 3, 4; that is, the song is played 13 time. Kenny Werner plays the song in 7 time with the 5 time intro, then change the time signature to 4 time.
+
+They often switch between various "times" in a song; they often play two or more times at same time.There may be no common name for this style but let me call it here as **multiple time switching (MTS)** .  Multiple time switching is a nondenominational tern of mine but this technique is very popular in various music these days.
 
 Basically any DAW application which has any quantization functionality which enables you to input tuplets other than three or four per a beat could implement multiple time switching; currently there are some of such DAW solutions,but they are not specialized for the purpose.
 
@@ -52,16 +54,16 @@ I have experimented to implement the quantization in LMMS and I found it was not
 
 [![](https://img.youtube.com/vi/z0xKevUfZg8/maxresdefault.jpg)](https://youtu.be/z0xKevUfZg8)
 
-But I have found some problems.
+In this video, modified version of LMMS is shown. This modified version of LMMS is enabled to input 1/7 and 1/5. And the bar consists multiple time signature of 7 time, 5 time and 3 time at same time.
+
+While I am playing around the experimental version, I have found some problems.
 
 ## Problems
-When I experimentally implement the extended quantization, I have encountered some problems. I will describe those problems in the other pages.
-
+When I experimentally implement the extended quantization, I have encountered some problems. 
 
 ## Increasing DefaultTicksPerTact
 
-
-## The Problem is Lack of its MIDI Resolution
+The entire problem is caused by insufficient LMMS's MIDI Resolution.
 
 The problem which would be suffered when we implement extended quantization is LMMS's MIDI resolution. Currently, LMMS's MIDI resolution is 192 which is too low to implement the quantization. 192 is 2 ^ 6 * 3 . It only contains two and three as its factors; therefore it cannot play tuplets other than two and three.
 
@@ -79,13 +81,14 @@ When I experimentally implement extended quantization in LMMS, I had to change *
 
 ## The Side Effect of increasing **DefaultTicksPerTact** 
 
-Changing the constant **DefaultTicksPerTact** drastically affects to LMMS's entire system. But I found it was not very bad thanks for the highly tidy LMMS's source codes.
+Changing the constant **DefaultTicksPerTact** drastically affects to LMMS's entire system. But I found it was not very bad thanks for the highly organized tidy LMMS's source codes.
 
 Only side effect which I saw is backward compatibility; changing **DefaultTicksPerTact** makes LMMS play older projects faster than expected.
 
 ## Previous Discussions Related to Increasing LMMS's PPQN
 
 I have searched the net about this and found following pages:
+
 * [How to make reggae](http://lmms.io/forum/viewtopic.php?f=3&t=3450#p11030)
 * [More PPQN? #1530](https://github.com/LMMS/lmms/issues/1530)
 * [Disabling or changing the Song Editor's Bar Grid #2171 ](https://github.com/LMMS/lmms/issues/2171)
@@ -139,5 +142,7 @@ There are 13 files which refer DefaultTicksPerTact :
 
 ## Decision
 
-SDM seemed proper for me. It seemed to me that many parts of LMMS does not have the reference to the current Song object. If PPQN is dynamic the current PPQN value should be in the current Song object. Miditime.cpp actually have some values that reflects the state of the current Song object without having the reference to the Song object. Modifying all the modules which are dependent of the Song object to have the reference to the Song object may be possible, but it seems to me that Static DefaultTicksPerTact method is simpler.
+At the time of encountering to the problem, SDM seemed proper for me. It seemed to me that many parts of LMMS does not have the reference to the current Song object. If PPQN is dynamic the current PPQN value should be in the current Song object. Miditime.cpp actually have some values that reflects the state of the current Song object without having the reference to the Song object. Modifying all the modules which are dependent of the Song object to have the reference to the Song object may be possible, but it seems to me that Static DefaultTicksPerTact method is simpler.
+
+
 
