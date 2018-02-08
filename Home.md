@@ -3,9 +3,9 @@ by [Ats Oka](https://github.com/ats4u/)
 
 ## About Me
 
-At the beginning of all, please let me introduce myself. I am very new to open source community and this is actually my first contribution. So is writing in English,too. SO please excuse me if there is anything which lacks politeness or contains vulgarity. It is because of my lack of experience.
+At the beginning of all, please let me introduce myself. I am very new to open source community and this is actually my first contribution. So is writing in English because I am from Japan. SO please excuse me if there is anything which lacks politeness or contains vulgarity. It is because of my lack of experience.
 
-And this is also the first attempt to write in C++ and show it to public. Because my entire career as programmer has been made by writing Delphi and Java. So my modification may consist bad manner of writing in C++.
+And this is also the first attempt to write in C++ and publish it to the public. Because my entire career as a programmer has been made by writing Delphi and Java... So my modification may consist bad manner of writing in C++.
 
 Excuse me in advance.
 
@@ -34,7 +34,7 @@ Basically any DAW application which has any quantization functionality which ena
 
 ### Bar Length Modification
 
-In this song, the bars change its length.
+In the following video, its time signature changes temporary.
 
 * [Mastodon - Cut you up with a Linoleum Knife](https://www.youtube.com/watch?v=53s13hXBX8w)
 
