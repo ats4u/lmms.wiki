@@ -143,3 +143,9 @@ At the time of encountering to the problem, SDM seemed proper for me. It seemed 
 
 
 
+## The Modified Version of PianoRoll
+
+The following screenshot is of the modified version of PianoRoll.
+
+[[https://github.com/ats4u/ats4u.github.io/blob/master/lmms-new-pianoroll.png]]
+
