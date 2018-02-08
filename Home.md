@@ -120,10 +120,9 @@ Let **DefaultTicksPerTact** remain a constant value and increase it to any suffi
 
 
 ## Discussion
-* Both methods need to keep current PPQN value to the project file.
-* Its backward compatibility will not be broken if the song loader regards absence of PPQN in those project files as 48 (=192 TicksPerTact).
-* DDM requires that every objects which referes DefaultTicksPerTact must keep the pointer to the current Song object.
-* SDM requires a new routine to traverse every notes inside every track objects.
+* Both methods may need some modification of project file because they need to store current PPQN value to the project file. Possible countermeasure of the breaking backward compatibility is setting good default value for it. Its backward compatibility will not be broken if the song loader regards absence of PPQN in those project files as 48 (=192 TicksPerTact).
+* DDM requires that every objects which refers DefaultTicksPerTact must keep the pointer to the current Song object which they often do not keep.
+* SDM requires conversioning of old project files because old project files will be played too fast if PPQN is increased. The new routine to traverse every notes inside every track objects.
 
 There are 13 files which refer DefaultTicksPerTact :
 * include/MidiTime.h 
@@ -138,7 +137,7 @@ There are 13 files which refer DefaultTicksPerTact :
 * src/core/Engine.cpp 
 * src/core/BBTrackContainer.cpp 
 * src/core/midi/MidiTime.cpp 
-* src/core/Song.cpp 
+* src/core/Song.cpp
 
 ## Decision
 
