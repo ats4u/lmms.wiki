@@ -78,6 +78,8 @@ I have searched the net about this and found following pages:
 * [Disabling or changing the Song Editor's Bar Grid](https://github.com/LMMS/lmms/issues/2171)
 * [Editing bass track in Piano Roll - won't show green lines](https://lmms.io/forum/viewtopic.php?t=4869)
 
+* [Disabling or changing the Song Editor's Bar Grid #2171](https://github.com/LMMS/lmms/issues/2171)
+
 I found some people do want the quantization. I also found some people want it for Song Editor,too.
 
 ## Possible Countermeasures for the Side Effect
