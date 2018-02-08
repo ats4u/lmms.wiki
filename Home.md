@@ -43,7 +43,7 @@ Listening to this at first time, you might think this is all in four time, but i
 ## The Current Situation
 In many DAW solution, **multiple time switching** may be performed by shrinking five quarter notes in to the size. This method is available without any special appliance, but it is not effective.
 
-**bar length modification** is supported in many DAW applications. LMMS does not currently support bar length modification.
+**bar length modification** is supported in many DAW applications. LMMS does not currently support bar length modification. In LMMS, time signature is defined and scoped at entire project and cannot be limited to specific part of the song.
 
 
 ## The Result of My Experiment to implement MTS and BLM 
